@@ -1,11 +1,11 @@
-This document describes the new release process of PHPUnit. It is still a work in progress. The new release process will be implemented beginning with the next major release (the next release made from `master`). This means that what currently is referred to as "PHPUnit 3.8" will become "PHPUnit 4".
+This document describes the new release process for PHPUnit. It is still a work in progress. The new release process will be implemented beginning with the next major release (the next release made from `master`). This means that what currently is referred to as "PHPUnit 3.8" will become "PHPUnit 4".
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](http://www.ietf.org/rfc/rfc2119.txt).
 
 # Alpha (Development)
 
 * New features must be developed in feature branches
-* When a feature is ready the respective feature branch will be merged to the `master` branch
+* When a feature is ready, the respective feature branch will be merged to the `master` branch
 * Nightly builds from the `master` branch will be made available as `phpunit-alpha-YYYY-MM-DD.phar`
 
 # Beta (Stabilization)
