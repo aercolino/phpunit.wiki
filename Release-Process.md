@@ -27,5 +27,5 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 # Backwards Compatibility
 
-* Backwards compatibility breaks are allowed between X.Y.Z and X+1.Y.Z
+* Backwards compatibility breaks are allowed (but should be avoided) between X.Y.Z and X+1.Y.Z
 * Backwards compatibility breaks are not allowed between X.Y.Z and X.Y.Z+1 (note that Y should always be 0)
