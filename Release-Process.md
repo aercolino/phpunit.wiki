@@ -21,9 +21,3 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 * A new stable release (X.Y+1.0) will be released after two months of stabilization
 * Stable releases will be made available as `phpunit-X.Y.Z.phar`
 * The latest stable release will be made available at [phpunit.phar](https://phar.phpunit.de/phpunit.phar)
-
-## Maintenance
-
-* Nightly builds from the stable branch branch will be made available as `phpunit-YYYY-MM-DD.phar`
-* There will be one stable release (X.Y.Z+1) per week in case at least one bug has been fixed since the previous stable release
-* The latest nightly build from the current stable branch will be made available at [phpunit-stable.phar](https://phar.phpunit.de/phpunit-stable.phar)
