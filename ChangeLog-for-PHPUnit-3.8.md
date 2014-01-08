@@ -1,6 +1,4 @@
-# ChangeLog for PHPUnit 3.8
-
-## Changes in PHPUnit
+# Changes in PHPUnit
 
 * Implemented #382: Added the `$options` parameter to `PHPUnit_Framework_TestCase::getMockFromWsdl()` for configuring the `SoapClient`.
 * Implemented #628: Added `PHPUnit_Framework_Assert::countOf(), a shortcut to get a `PHPUnit_Framework_Constraint_Count` instance.
@@ -31,14 +29,14 @@
 * Fixed: `phpt` test cases now use the correct php binary when executed through wrapper scripts.
 * PHPUnit 3.8 is only supported on PHP 5.4.7 (or later).
 
-## Changes in PHPUnit_MockObject
+# Changes in PHPUnit_MockObject
 
 * A more useful error message is now displayed when the stubbing or mocking of a method fails because a class or interface that is used in the method's signature is not loaded.
 * Implemented #108: Improved error reporting when invocation parameters don't match.
 * Implemented #132: Implemented Test Proxies.
 * Fixed #127: Stub/Mock "loses configuration" when passed to another test.
 
-## Changes in PHP_CodeCoverage
+# Changes in PHP_CodeCoverage
 
 * Migrated the HTML report from Bootstrap 2.3 to Bootstrap 3
 * Implemented #148: Added a small "back to the top" link which appears when scrolling through code in the file view
