@@ -1,6 +1,4 @@
-# ChangeLog for PHPUnit 3.7
-
-## Changes in PHPUnit
+# Changes in PHPUnit
 
 * Implemented #200: When using process-isolation don't die silently when unserializing the test result fails.
 * Implemented #206: Added a `callback` constraint that is useful for making complex assertions.
@@ -33,13 +31,13 @@
 * Removed deprecated `PHPUnit_Extensions_OutputTestCase` class.
 * PHPUnit 3.7 is only supported on PHP 5.3.3 (or later) and PHP 5.4.7 (or later) is highly recommended.
 
-## Changes in PHPUnit_MockObject
+# Changes in PHPUnit_MockObject
 
 * Implemented #47: Make cloning of arguments passed to mocked methods optional.
 * Implemented #84: `getMockFromWsdl()` now works with namespaces.
 * Fixed #90: Mocks with a fixed class name could only be created once.
 
-## Changes in PHP_CodeCoverage
+# Changes in PHP_CodeCoverage
 
 * The HTML report has been redesigned.
 * The new `@coversDefaultClass` annotation enables short `@covers` annotations when working with long class names or namespaces.
