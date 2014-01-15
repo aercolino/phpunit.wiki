@@ -1,5 +1,148 @@
 # Changes in PHPUnit
 
+## PHPUnit 3.7.29
+
+* Fixed #748: Fatal error in JSON test listener when `markTestSkipped()` is used in `setUpBeforeClass()`
+* Fixed #1031: Warning when `mbstring.func_overload` is enabled
+* Fixed #1048: Implementation of `PHPUnit_Framework_Constraint_ArrayHasKey` is incompatible with HHVM
+* Fixed #1051: Implementation of `PHPUnit_Util_PHP` is incompatible with HHVM
+
+## PHPUnit 3.7.28
+
+* Fixed #1004: Stubbing/Mocking does not work in process isolation when using PHPUnit PHAR
+* Fixed #1021: Backtrace on Windows (phar) not being filtered properly
+
+## PHPUnit 3.7.27
+
+* Fixed #999: phpunit.phar is missing resources (such as templates)
+
+## PHPUnit 3.7.26
+
+* Upgraded bundled version of PHP_TokenStream in the PHP Archive (PHAR) distribution of PHPUnit.
+
+## PHPUnit 3.7.25
+
+* Upgraded bundled versions of PHP_CodeCoverage and PHPUnit_Selenium in the PHP Archive (PHAR) distribution of PHPUnit.
+
+## PHPUnit 3.7.24
+
+* Fixed #982: Process Isolation does not work when using PHPUnit from a PHP Archive (PHAR)
+
+## PHPUnit 3.7.23
+
+* Dependencies updated to latest version in PHP Archive (PHAR) distribution.
+
+## PHPUnit 3.7.22
+
+* Fixed #948: Do not die on binary output with JSON logging.
+* Implemented a workaround for [PHP bug #63055](https://bugs.php.net/bug.php?id=63055).
+* It is now possible to use [generators](https://wiki.php.net/rfc/generators) as data providers.
+
+## PHPUnit 3.7.21
+
+* Fixed #277: Account for `auto-globals-jit` when setting `$_ENV` and `$_SERVER` variables in the xml config.
+* Fixed #924: PHPUnit depends on packages that broke backwards compatibility.
+
+## PHPUnit 3.7.20
+
+* Fixed #883: Stand-alone functions `logicalAnd()`, `logicalOr()`, and `logicalXor()` did not work.
+* Fixed #889: Suppress `open_basedir` warnings while searching for the composer autoloader.
+* Fixed #890: Correctly parse single-line @expectedException annotations.
+* Fixed #891: Better messages when JSON-related assertions receive invalid JSON.
+* Fixed #896: Use the proper `toString()` method inside `PHPUnit_Framework_TestFailure::toString()`.
+* Fixed #902: Allow symfony/yaml >=2.0,<3.0
+* Fixed #908: Don't rely on composer to set up the `include_path` for `ErrorHandler.php`.
+
+## PHPUnit 3.7.19
+
+* Fixed #763: `assertTag()` fails to match content in CDATA sections.
+* Fixed #860: Version requirement for `symfony/yaml` is too restrictive.
+* Fixed #863: Number of tests to run calculated incorrectly when `--repeat` is used.
+
+## PHPUnit 3.7.18
+
+* Make sure the autoloader for PEAR-based installation is not used when PHPUnit is installed via Composer.
+
+## PHPUnit 3.7.17
+
+* Make sure the autoloader for PEAR-based installation is not used when PHPUnit is installed via Composer.
+
+## PHPUnit 3.7.16
+
+* Make sure the autoloader for PEAR-based installation is not used when PHPUnit is installed via Composer.
+
+## PHPUnit 3.7.15
+
+* Fixed #823: Process isolation not working on windows if there are spaces in path to `php.exe`
+* Fixed #830: PHP notice in `PHPUnit_Util_XML`
+
+## PHPUnit 3.7.14
+
+* Fixed #751: NaN is not equal to NaN now to match PHPs behavior
+* Fixed #796 in #799: Mocking a method with a reference to an object made argument matches fail.
+
+## PHPUnit 3.7.13
+
+* Fixed #710: Ensure isolation tests display errors so they can be handled by the test runner.
+* Fixed sebastianbergmann/phpunit-mock-objects#81.
+* Fixed an issue where PHP complained about an undeclared `$time` variable when running tests in strict mode.
+
+## PHPUnit 3.7.12
+
+* Fixed version number.
+
+## PHPUnit 3.7.11
+
+* Fixed installation issue for Symfony/Yaml.
+
+## PHPUnit 3.7.10
+
+* Fixed #709: `assertJsonStringEqualsJsonFile` didn't work with json arrays.
+* Fixed #734: `phpunit.phar` cannot be executed if it is renamed.
+* Fixed error message when `assertArrayHasKey()` and `assertArrayNotHasKey()` are invoked with wrong arguments.
+
+## PHPUnit 3.7.9
+
+* Fixed #708: JSON matcher source files missing from `package.xml`.
+
+## PHPUnit 3.7.8
+
+* Fixed #688: Invoke autoloader when checking for `Symfony\Component\Yaml\Dumper`.
+
+## PHPUnit 3.7.7
+
+* Added missing file to PEAR package.
+
+## PHPUnit 3.7.6
+
+* Fixed #682: `phpunit` script appears in stacktrace (when PHPUnit is installed through Composer).
+
+## PHPUnit 3.7.5
+
+* PHPUnit now uses `$_SERVER['SCRIPT_NAME']` instead of `$_SERVER['_']` to filter the `phpunit` script (as the latter is not set when PHPUnit is invoked from Apache Ant's `<exec>` task, for instance).
+
+## PHPUnit 3.7.4
+
+* Fixed #682: `phpunit` script appears in stacktrace.
+
+## PHPUnit 3.7.3
+
+* Improvements to running PHPUnit from a PHAR.
+
+## PHPUnit 3.7.2
+
+* Implemented #656: Always clean up mock objects (and free up memory).
+* Implemented #664: Do not rely on autoloader class map to populate blacklist.
+* Added the `addUncoveredFilesFromWhitelist` configuration setting back in.
+* Fixed #655: Reverted 'More than two positional arguments provided' check as it turned out to be a BC issue.
+* Disable token caching (in PHP_TokenStream, used by PHP_CodeCoverage) by default (to reduce memory footprint).
+
+## PHPUnit 3.7.1
+
+* The version number is now displayed when using PHPUnit from a Composer install or Git checkout.
+
+## PHPUnit 3.7.0
+
 * Implemented #200: When using process-isolation don't die silently when unserializing the test result fails.
 * Implemented #206: Added a `callback` constraint that is useful for making complex assertions.
 * Implemented #207: Restore current working directory if is changed by a test case.
