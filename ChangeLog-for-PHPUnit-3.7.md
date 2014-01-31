@@ -1,5 +1,11 @@
 # Changes in PHPUnit
 
+## PHPUnit 3.7.30
+
+* Fixed #1125: Prevent side effect when using `PHPUnit_Framework_Constraint_Count` on `Iterator` instances
+* Upgraded bundled version of PHP_CodeCoverage in the PHP Archive (PHAR) distribution of PHPUnit
+* Upgraded bundled version of Text_Template in the PHP Archive (PHAR) distribution of PHPUnit
+
 ## PHPUnit 3.7.29
 
 * Fixed #748: Fatal error in JSON test listener when `markTestSkipped()` is used in `setUpBeforeClass()`
