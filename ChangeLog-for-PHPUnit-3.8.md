@@ -27,7 +27,6 @@
 * Fixed #808: Resources are now reported as `resource(13) of type (stream)` instead of `NULL`.
 * Fixed #873: PHPUnit suppresses exceptions thrown outside of test case function.
 * Fixed: `phpt` test cases now use the correct php binary when executed through wrapper scripts.
-* PHPUnit 3.8 is only supported on PHP 5.4.7 (or later).
 
 # Changes in PHPUnit_MockObject
 
@@ -41,4 +40,3 @@
 * Migrated the HTML report from Bootstrap 2.3 to Bootstrap 3
 * Implemented #148: Added a small "back to the top" link which appears when scrolling through code in the file view
 * Added an option to raise an exception when code is unintentionally covered
-* PHP_CodeCoverage 1.3 is only supported on PHP 5.4.7 (or later)
