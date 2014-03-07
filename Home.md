@@ -1,6 +1,6 @@
 # Announcements
 
-# [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]]
+* [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]]
 
 # Detailed ChangeLogs
 
