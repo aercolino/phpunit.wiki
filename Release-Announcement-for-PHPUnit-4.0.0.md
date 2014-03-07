@@ -10,6 +10,8 @@ PHPUnit 4.0 introduces many new features. Here is a list of the highlights:
 
 * Support for [HHVM](http://hhvm.com/)
 * [Test Proxies](https://github.com/sebastianbergmann/phpunit-mock-objects/issues/132) for more effective integration testing
+* [Improvement of `@covers` and addition of `@uses`](https://github.com/sebastianbergmann/php-code-coverage/issues/140) for better code coverage analysis
+* Fine grained control over the checks performed in strict mode
 * Support for the `@before`, `@after`, `@beforeClass` and `@afterClass` annotations
 
 ## Removed Features
