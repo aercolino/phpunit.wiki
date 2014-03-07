@@ -23,6 +23,8 @@ PHPUnit 4.0 introduces many new features. Here is a list of the highlights:
 configuration file. When upgrading, you may need to update relative paths for
 the following configurations `testSuiteLoaderFile`, `printerFile`, `testsuites/file`, and `testsuites/exclude`.
 
+* [The numeric comparator is no longer invoked when provided with two strings](https://github.com/sebastianbergmann/phpunit/commit/f5df97cda0b25f2b7368395344da095ac529de62).
+
 ## Obtaining PHPUnit 4.0
 
 We distribute a [PHP Archive (PHAR)](http://php.net/phar) that contains everything you need in order to use PHPUnit. Simply download it from [here](https://phar.phpunit.de/phpunit.phar), make it executable, and put it into your `$PATH`, for instance.
