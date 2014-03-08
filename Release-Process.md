@@ -4,13 +4,13 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 * New features must be developed in feature branches
 * When a feature is ready, the respective feature branch will be merged to the `master` branch
-* Nightly builds from the `master` branch will be made available as `phpunit-alpha-YYYY-MM-DD.phar`
+* Nightly builds from the `master` branch will be made available at `https://phar.phpunit.de/phpunit-alpha-YYYY-MM-DD.phar`
 * The latest nightly build from the `master` branch will be made available at `https://phar.phpunit.de/phpunit-alpha.phar`
 
 # Beta (Stabilization)
 
 * A new release branch is created every two months
-* Nightly builds from the current beta branch branch will be made available as `phpunit-beta-YYYY-MM-DD.phar`
+* Nightly builds from the current beta branch branch will be made available at `https://phar.phpunit.de/phpunit-beta-YYYY-MM-DD.phar`
 * The latest nightly build from the current beta branch will be made available at `https://phar.phpunit.de/phpunit-beta.phar`
 
 # Stable Release
