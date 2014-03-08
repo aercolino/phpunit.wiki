@@ -35,6 +35,8 @@ Alternatively, you may use Composer or the PEAR Installer to download and instal
 
 Please note that starting with PHPUnit 4.0.0 the PEAR package of PHPUnit is merely a distribution mechanism for the PHP Archive (PHAR) and that many of PHPUnit's dependencies will no longer be released individually via PEAR. We will eventually stop making releases of PHPUnit available via PEAR altogether.
 
+Please note that using the PEAR installer to update from PHPUnit 3.7 to PHPUnit 4.0 will leave stale source files from previous versions of PHPUnit's dependencies (PHP_CodeCoverage, PHPUnit_MockObject, ...) behind in your PHP environment's PEAR directory. It is advised to uninstall the respective PEAR packages.
+
 ## Requirements
 
 PHPUnit 4.0 requires PHP 5.3.3; using the latest version of PHP is highly recommended.
