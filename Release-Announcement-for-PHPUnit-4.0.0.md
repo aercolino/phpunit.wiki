@@ -14,6 +14,7 @@ PHPUnit 4.0 introduces many new features. Here is a list of the highlights:
 * [Test Proxies](https://github.com/sebastianbergmann/phpunit-mock-objects/issues/132) for more effective integration testing
 * [Improvement of `@covers` and addition of `@uses`](https://github.com/sebastianbergmann/php-code-coverage/issues/140) for better code coverage analysis
 * Fine grained control over the checks performed in strict mode
+* Simplified stubbing of return values using the new [willReturn*()](https://github.com/sebastianbergmann/phpunit-mock-objects/pull/147) syntax
 * Support for the `@before`, `@after`, `@beforeClass` and `@afterClass` annotations
 * Support for [Patch Coverage](https://github.com/sebastianbergmann/phpcov/issues/1) through `phpcov` command-line tool
 
