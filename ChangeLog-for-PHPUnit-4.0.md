@@ -1,5 +1,31 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.0.6
+
+* New release of PHPUnit as PHAR and PEAR package with updated dependencies
+
+## PHPUnit 4.0.5
+
+* New release of PHPUnit as PHAR and PEAR package with updated dependencies
+
+## PHPUnit 4.0.4
+
+* Fixed stacktrace filtering when PHPUnit is used from a PHAR
+
+## PHPUnit 4.0.3
+
+* New release of PHPUnit as PHAR and PEAR package with updated dependencies
+
+## PHPUnit 4.0.2
+
+*  Fixed an issue related to displaying PHPUnit's version number
+
+## PHPUnit 4.0.1
+
+* Fixed collection of code coverage data for tests that use a data provider
+
+## PHPUnit 4.0.0
+
 * Implemented #382: Added the `$options` parameter to `PHPUnit_Framework_TestCase::getMockFromWsdl()` for configuring the `SoapClient`.
 * Implemented #628: Added `PHPUnit_Framework_Assert::countOf(), a shortcut to get a `PHPUnit_Framework_Constraint_Count` instance.
 * Implemented #711: `coverage-text` now has an XML `showOnlySummary` option.
