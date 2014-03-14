@@ -5,4 +5,6 @@
 
 # Changes in PHPUnit_MockObject
 
+* [Added `withConsecutive()` matcher](https://github.com/sebastianbergmann/phpunit-mock-objects/commit/8f0d753689a21f93be559c135439e8da2cbd42e4)
+
 # Changes in PHP_CodeCoverage
