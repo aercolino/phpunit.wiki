@@ -1,5 +1,13 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.0.8
+
+* Fixed [#1186](https://github.com/sebastianbergmann/phpunit/issues/1186): `@before` and `@after` methods are not called in `@dataProvider` methods
+
+## PHPUnit 4.0.7
+
+* Removed dependency on `phpunit/dbunit` in `composer.json` that was unintentionally added in PHPUnit 4.0.6
+
 ## PHPUnit 4.0.6
 
 * New release of PHPUnit as PHAR and PEAR package with updated dependencies
