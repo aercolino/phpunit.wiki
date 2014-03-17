@@ -1,5 +1,11 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.0.9
+
+* The "No code coverage will be generated." message was displayed even when code coverage reporting was not requested
+* Optimized the search for the `@before`, `@after`, `@beforeClass` and `@afterClass` annotations
+* Optimized the usage of `SebastianBergmann\Environment\Runtime::canCollectCodeCoverage()`
+
 ## PHPUnit 4.0.8
 
 * Fixed [#1186](https://github.com/sebastianbergmann/phpunit/issues/1186): `@before` and `@after` methods are not called in `@dataProvider` methods
