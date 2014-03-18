@@ -1,5 +1,9 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.0.10
+
+* New release of PHPUnit as PHAR and PEAR package with updated dependencies (most notably a [fix](https://github.com/sebastianbergmann/phpunit-mock-objects/commit/c5e6274b8f2bf983cf883bb375cf44f99aff200e) in the mock object generator that caused a [performance regression](https://github.com/sebastianbergmann/phpunit/issues/1187))
+
 ## PHPUnit 4.0.9
 
 * The "No code coverage will be generated." message was displayed even when code coverage reporting was not requested
