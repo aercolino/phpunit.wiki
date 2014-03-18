@@ -1,5 +1,9 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.0.11
+
+* Fixed unintended autoloader invokation triggered by the `@beforeClass` and `@afterClass` annotations
+
 ## PHPUnit 4.0.10
 
 * New release of PHPUnit as PHAR and PEAR package with updated dependencies (most notably a [fix](https://github.com/sebastianbergmann/phpunit-mock-objects/commit/c5e6274b8f2bf983cf883bb375cf44f99aff200e) in the mock object generator that caused a [performance regression](https://github.com/sebastianbergmann/phpunit/issues/1187))
