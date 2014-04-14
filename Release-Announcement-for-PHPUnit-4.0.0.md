@@ -21,6 +21,7 @@ PHPUnit 4.0 introduces many new features. Here is a list of the highlights:
 ## Backwards Compatibility Issues
 
 * The limited support for [stubbing and mocking static methods](http://sebastian-bergmann.de/blog/883-Stubbing-and-Mocking-Static-Methods.html) that was introduced in PHPUnit 3.5 has been removed. This feature only worked when the stubbed or mocked static method was invoked from another method of the same class. We believe that the limited use of this feature did not justify the increased complexity in the test doubles code generator it incurred. We apologize for any inconvenience this removal may cause and encourage refactoring the code under test to not require this feature for testing.
+* The `addRiskyTest()` was added to the `PHPUnit_Framework_TestListener` interface. Classes that implement this interface have to implement this new method. This is the reason why PHPStorm 7 is not compatible with PHPUnit 4, for instance.
 * The fixes for [#552](https://github.com/sebastianbergmann/phpunit/issues/552), [#573](https://github.com/sebastianbergmann/phpunit/issues/573), and [#582](https://github.com/sebastianbergmann/phpunit/issues/582) required a change to how relative paths are resolved for PHPUnit's XML configuration file. All relative paths in a configuration file are now resolved relative to that
 configuration file. When upgrading, you may need to update relative paths for
 the following configurations `testSuiteLoaderFile`, `printerFile`, `testsuites/file`, and `testsuites/exclude`.
