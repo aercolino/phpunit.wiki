@@ -1,8 +1,28 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.0.16
+
+* [Fixed handling of the `--report-useless-tests`, `--strict-coverage`, `--disallow-test-output`, and `--enforce-time-limit` options](https://github.com/sebastianbergmann/phpunit/commit/38baa9670711adedfe44ef24a33b568f61f3f045)
+
+## PHPUnit 4.0.15
+
+* New release of PHPUnit as PHAR and PEAR package with updated dependencies
+
+## PHPUnit 4.0.14
+
+* New release of PHPUnit as PHAR and PEAR package with updated dependencies
+
+## PHPUnit 4.0.13
+
+* New release of PHPUnit as PHAR and PEAR package with updated dependencies
+
+## PHPUnit 4.0.12
+
+* [Use blacklist from PHP_CodeCoverage](https://github.com/sebastianbergmann/phpunit/commit/16152ba4b8d0104ce34f60cb71b2b982ba84c898)
+
 ## PHPUnit 4.0.11
 
-* Fixed unintended autoloader invokation triggered by the `@beforeClass` and `@afterClass` annotations
+* [Fixed unintended autoloader invokation triggered by the `@beforeClass` and `@afterClass` annotations](https://github.com/sebastianbergmann/phpunit/commit/f12e10fddc3ccbddb652a04d9036aeb5a6d54bff)
 
 ## PHPUnit 4.0.10
 
