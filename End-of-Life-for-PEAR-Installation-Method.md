@@ -1,0 +1,11 @@
+PHPUnit was maintained in `cvs.php.net` and released on `pear.php.net` from its inception in 2001 until [July 2006](http://sebastian-bergmann.de/blog/610-So-Long,-and-Thanks-for-All-the-PEARs.html). PHPUnit was maintained in `svn.phpunit.de` from July 2006 until December 2009 when its [development moved to GitHub](http://sebastian-bergmann.de/blog/876-PHPUnit-Development-Moved-to-GitHub.html). Until today, April, 21 2014, every PHPUnit release was made available as a PEAR package. These PEAR packages were hosted on `pear.phpunit.de` since July 2006.
+
+Since PHPUnit 3.7, released in the fall of 2012, using the PEAR Installer was no longer the only installation method for PHPUnit. Today most users of PHPUnit prefer to use a [PHP Archive (PHAR) of PHPUnit](http://phpunit.de/getting-started.html) or Composer to [download and install PHPUnit](http://phpunit.de/manual/current/en/installation.html#installation.composer).
+
+Starting with [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]] the PEAR package of PHPUnit was merely a distribution mechanism for the PHP Archive (PHAR) and many of PHPUnit's dependencies were no longer released as PEAR packages. Furthermore, the PEAR installation method has been removed from the documentation.
+
+We are taking the next step in retiring the PEAR installation method with today's release of PHPUnit 3.7.35 and PHPUnit 4.0.17. These two releases are the last versions of PHPUnit released as PEAR packages. Installing them using the PEAR Installer will trigger a deprecation message on every execution of the commandline test runner.
+
+The process of retiring [pear.phpunit.de](https://pear.phpunit.de/) is tracked in [ticket #1229](https://github.com/sebastianbergmann/phpunit/issues/1229). The final step will be the shutdown of [pear.phpunit.de](https://pear.phpunit.de/). This will happen no later than December 31, 2014.
+
+We would like to use this opportunity to thank [Stig Bakken](https://github.com/stigsb) for his work on PEAR in the early days of PHP 4, [Greg Beaver](https://github.com/cellog) for his work on the PEAR Installer, and [Fabien Potencier](https://github.com/fabpot) for his work on Pirum without which maintaining a PEAR channel server this long would have been unbearable.
