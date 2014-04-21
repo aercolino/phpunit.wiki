@@ -1,5 +1,6 @@
 # Announcements
 
+* [[End of Life for PEAR Installation Method]]
 * [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]]
 
 # Detailed ChangeLogs
