@@ -41,6 +41,4 @@ Please note that using the PEAR installer to update from PHPUnit 3.7 to PHPUnit 
 
 ## Requirements
 
-PHPUnit 4.0 requires PHP 5.3.3; using the latest version of PHP is highly recommended.
-
-For code coverage support, Xdebug 2.1.3 is required; using the latest version of Xdebug is highly recommended.
+PHPUnit 4.0 requires PHP 5.3.3; using the latest version of PHP is highly recommended. The [documentation](http://phpunit.de/manual/4.0/en/installation.html#installation.requirements) has a detailed list of the PHP extensions that are required to use PHPUnit.
