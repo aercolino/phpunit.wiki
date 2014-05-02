@@ -1,8 +1,8 @@
 # Announcements
 
-* [[PHPUnit 4.1|Release Announcement for PHPUnit 4.1.0]]
-* [[End of Life for PEAR Installation Method]]
-* [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]]
+* [[PHPUnit 4.1|Release Announcement for PHPUnit 4.1.0]] (May 2, 2014)
+* [[End of Life for PEAR Installation Method]] (April 21, 2014)
+* [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]] (March 7, 2014)
 
 # Detailed ChangeLogs
 
