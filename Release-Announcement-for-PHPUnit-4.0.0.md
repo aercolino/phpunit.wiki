@@ -4,8 +4,6 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.0
 
 PHPUnit 4.0.0 is the first version of PHPUnit that follows our new [[release process|Release Process]]. It is also the first release of PHPUnit to ship new features since September of 2012 when PHPUnit 3.7 was released. Our goal with the new release process is to deliver new features into the hands of our users every two months.
 
-There is no beta release series of PHPUnit at the moment since we only just started implementing the new release process. This will change on April 4, 2014 when PHPUnit 4.1 moves from alpha to beta. PHPUnit 4.1 is scheduled to become stable on May 2, 2014.
-
 ## New Features
 
 PHPUnit 4.0 introduces many new features. Here is a list of the highlights:
