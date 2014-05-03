@@ -1,5 +1,14 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.0.20
+
+* Fixed [#1242](https://github.com/sebastianbergmann/phpunit/issues/1242): `--self-update` uses OpenSSL API that is deprecated in PHP 5.6
+
+## PHPUnit 4.0.19
+
+* Fixed [#1193](https://github.com/sebastianbergmann/phpunit/issues/1193): Process isolation does not work correctly when PHPUnit is used from PHAR
+* Fixed a BC break related to comparing `DOMNode` objects that was introduced in PHPUnit 4.0.18
+
 ## PHPUnit 4.0.18
 
 * Fixed [#1218](https://github.com/sebastianbergmann/phpunit/issues/1218): `--self-update` destroys symlink
