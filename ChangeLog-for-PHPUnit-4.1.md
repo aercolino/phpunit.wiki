@@ -1,5 +1,9 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.1.2
+
+* New release of PHPUnit as PHP Archive (PHAR) with updated dependencies
+
 ## PHPUnit 4.1.1
 
 * Added `--selfupdate` alias for `--self-update`
