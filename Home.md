@@ -6,7 +6,7 @@
 
 # Detailed ChangeLogs
 
-* [[PHPUnit 4.3|ChangeLog for PHPUnit 4.3]] (**alpha**, to become _stable_ on October 3, 2014)
+* [[PHPUnit 4.3|ChangeLog for PHPUnit 4.3]] (**alpha**, to go into _beta_ on August 8, 2014)
 * [[PHPUnit 4.2|ChangeLog for PHPUnit 4.2]] (**beta**, to become _stable_ on August 8, 2014)
 * [[PHPUnit 4.1|ChangeLog for PHPUnit 4.1]] (**stable** since on May 2, 2014)
 * [[PHPUnit 4.0|ChangeLog for PHPUnit 4.0]] (**stable** since March 7, 2014)
