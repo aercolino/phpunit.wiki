@@ -9,3 +9,17 @@ We are taking the next step in retiring the PEAR installation method with today'
 The process of retiring [pear.phpunit.de](https://pear.phpunit.de/) is tracked in [ticket #1229](https://github.com/sebastianbergmann/phpunit/issues/1229). The final step will be the shutdown of [pear.phpunit.de](https://pear.phpunit.de/). This will happen no later than December 31, 2014.
 
 We would like to use this opportunity to thank [Stig Bakken](https://github.com/stigsb) for his work on PEAR in the early days of PHP 4, [Greg Beaver](https://github.com/cellog) for his work on the PEAR Installer, and [Fabien Potencier](https://github.com/fabpot) for his work on Pirum without which maintaining a PEAR channel server this long would have been unbearable.
+
+## Removing a PEAR-installed PHPUnit environment
+
+If you have installed PHPUnit 3.7 using the PEAR Installer then you need to uninstall at least the `PHPUnit`, `PHPUnit_MockObject`, and `PHP_CodeCoverage` PEAR packages:
+
+    $ pear uninstall phpunit/PHPUnit \
+                     phpunit/PHPUnit_MockObject \
+                     phpunit/PHP_CodeCoverage
+
+If you have installed PHPUnit 4.0 using the PEAR Installer then you only need to uninstall the `PHPUnit` PEAR package:
+
+    $ pear uninstall phpunit/PHPUnit
+
+You may have other packages from the `pear.phpunit.de` channel installed, for instance as dependencies for other tools that you may have installed. If `pear list -c phpunit` shows that you still have packages from the `pear.phpunit.de` channel installed then you should uninstall those packages, too. Please make sure, though, that these packages are not required by other tools that you may have installed.
