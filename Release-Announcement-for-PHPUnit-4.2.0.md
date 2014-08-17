@@ -8,6 +8,10 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.2
 * `trigger_error(__METHOD__ . ' is deprecated', E_USER_DEPRECATED);` is used now to indicate that a PHPUnit API method is deprecated; the old "system" for deprecating methods has been removed
 * The PHP Archive (PHAR) distribution of PHPUnit can now be used as a library; `include()`ing or `require()`ing it will not execute the CLI test runner
 
+## Notable Changes
+
+* [phpunit-mock-objects](https://github.com/sebastianbergmann/phpunit-mock-objects) now uses the [ocramius/Instantiator](https://github.com/Ocramius/Instantiator/) component to avoid constructor invocation when instantiating classes
+
 ## Obtaining PHPUnit 4.2
 
 We distribute a [PHP Archive (PHAR)](http://php.net/phar) that contains everything you need in order to use PHPUnit. Simply download it from [here](https://phar.phpunit.de/phpunit.phar), make it executable, and put it into your `$PATH`, for instance.
