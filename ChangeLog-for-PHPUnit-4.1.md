@@ -1,5 +1,10 @@
 # Changes in PHPUnit
 
+## PHPUnit 4.1.6
+
+* Fixed [#1380](https://github.com/sebastianbergmann/phpunit/issues/1380): `assertMatch()` returns `Unexpected end tag : hr`
+* Fixed [#1390](https://github.com/sebastianbergmann/phpunit/issues/1390): Licensing issue with third-party components bundled in PHAR distribution
+
 ## PHPUnit 4.1.5
 
 * Implemented [#1330](https://github.com/sebastianbergmann/phpunit/issues/1330): Allow non-ambiguous shortened long options
