@@ -21,7 +21,7 @@ Alternatively, you may use Composer to download and install PHPUnit as well as i
 
 ## Requirements
 
-PHPUnit 4.2 requires PHP 5.3.3; using the latest version of PHP is highly recommended. The [documentation](http://phpunit.de/manual/4.1/en/installation.html#installation.requirements) has a detailed list of the PHP extensions that are required to use PHPUnit.
+PHPUnit 4.2 requires PHP 5.3.3; using the latest version of PHP is highly recommended. The [documentation](http://phpunit.de/manual/4.2/en/installation.html#installation.requirements) has a detailed list of the PHP extensions that are required to use PHPUnit.
 
 ## Looking Ahead
 
