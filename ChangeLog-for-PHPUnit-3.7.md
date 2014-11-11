@@ -1,5 +1,38 @@
 # Changes in PHPUnit
 
+## PHPUnit 3.7.38
+
+* Fixed #1472: `assertEqualXMLStructure()` modifies the tested elements
+
+## PHPUnit 3.7.37
+
+* Fixed #1193: Problem with "headers already sent" in isolated tests when using PHPUnit from PHAR
+
+## PHPUnit 3.7.36
+
+* Fixed #1143: The state in mocked static objects is not cleaned up when an exception is caught by PHPUnit
+* Fixed #1231: Version information is printed to `stdout` instead of `stderr` when `--stderr` is used
+
+## PHPUnit 3.7.35
+
+* PHPUnit now prints a message that the PEAR installation method is no longer supported
+
+## PHPUnit 3.7.34
+
+* New release of PHPUnit with updated Composer dependencies
+
+## PHPUnit 3.7.33
+
+* Fixed #1159: `@require` annotation does not work with `\r\n` line ending
+
+## PHPUnit 3.7.32
+
+* Workaround for [composer/composer#2757](https://github.com/composer/composer/issues/2757)
+
+## PHPUnit 3.7.31
+
+* New release of PHPUnit as PHAR with updated dependencies
+
 ## PHPUnit 3.7.30
 
 * Fixed #1125: Prevent side effect when using `PHPUnit_Framework_Constraint_Count` on `Iterator` instances
