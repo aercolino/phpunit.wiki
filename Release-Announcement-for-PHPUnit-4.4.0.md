@@ -2,7 +2,7 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.4
 
 ## New Features
 
-TBD
+* Added the `assertArraySubset()` assertion
 
 ## Obtaining PHPUnit 4.4
 
