@@ -4,6 +4,10 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.4
 
 * Added the `assertArraySubset()` assertion
 
+## Notable Changes
+
+* The [global-state](https://github.com/sebastianbergmann/global-state) component is now used for the backup/restore of global state before/after test execution
+
 ## Obtaining PHPUnit 4.4
 
 We distribute a [PHP Archive (PHAR)](http://php.net/phar) that contains everything you need in order to use PHPUnit. Simply download it from [here](https://phar.phpunit.de/phpunit.phar), make it executable, and put it into your `$PATH`, for instance.
