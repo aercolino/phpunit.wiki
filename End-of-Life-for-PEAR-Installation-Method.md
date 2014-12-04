@@ -6,6 +6,12 @@ Starting with [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]] the PEAR pa
 
 We are taking the next step in retiring the PEAR installation method with today's release of PHPUnit 3.7.35 and PHPUnit 4.0.17. These two releases are the last versions of PHPUnit released as PEAR packages. Installing them using the PEAR Installer will trigger a deprecation message on every execution of the commandline test runner.
 
+***
+
+**Update:** On December 1, 2014 we released PHPUnit 3.7.36 and PHPUnit 4.0.18 as PEAR packages. These PEAR packages do not install a working version of PHPUnit. They merely install a script that prints an error message.
+
+***
+
 The process of retiring [pear.phpunit.de](https://pear.phpunit.de/) is tracked in [ticket #1229](https://github.com/sebastianbergmann/phpunit/issues/1229). The final step will be the shutdown of [pear.phpunit.de](https://pear.phpunit.de/). This will happen no later than December 31, 2014.
 
 We would like to use this opportunity to thank [Stig Bakken](https://github.com/stigsb) for his work on PEAR in the early days of PHP 4, [Greg Beaver](https://github.com/cellog) for his work on the PEAR Installer, and [Fabien Potencier](https://github.com/fabpot) for his work on Pirum without which maintaining a PEAR channel server this long would have been unbearable.
