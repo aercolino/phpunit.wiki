@@ -2,7 +2,7 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.3
 
 ## New Features
 
-TBD
+* Added the `@expectedExceptionMessageRegExp` annotation
 
 ## Notable Changes
 
