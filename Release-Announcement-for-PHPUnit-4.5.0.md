@@ -8,8 +8,7 @@ TBD
 
 We distribute a [PHP Archive (PHAR)](http://php.net/phar) that contains everything you need in order to use PHPUnit. Simply download it from [here](https://phar.phpunit.de/phpunit.phar), make it executable, and put it into your `$PATH`, for instance.
 
-Alternatively, you may use Composer to download and install PHPUnit as well as its dependencies. 
-[[Please note that we no longer support the PEAR installation method.|End of Life for PEAR Installation Method]]
+Alternatively, you may use Composer to download and install PHPUnit as well as its dependencies.
 
 ## Requirements
 
