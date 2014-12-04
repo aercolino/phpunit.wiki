@@ -2,7 +2,8 @@ The PHPUnit development team announces the immediate availability of PHPUnit 4.5
 
 ## New Features
 
-TBD
+* Out-of-the-Box support for [Prophecy](https://phpunit.de/manual/current/en/test-doubles.html#test-doubles.prophecy)
+* Added `--columns <n>` commandline option to set the number of columns to use for progress outout. `--columns max` may be used to use the maximum number of columns available in the current terminal.
 
 ## Obtaining PHPUnit 4.5
 
