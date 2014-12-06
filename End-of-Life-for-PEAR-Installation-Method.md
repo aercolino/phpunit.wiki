@@ -12,7 +12,7 @@ We are taking the next step in retiring the PEAR installation method with today'
 
 ***
 
-The process of retiring [pear.phpunit.de](https://pear.phpunit.de/) is tracked in [ticket #1229](https://github.com/sebastianbergmann/phpunit/issues/1229). The final step will be the shutdown of [pear.phpunit.de](https://pear.phpunit.de/). This will happen no later than December 31, 2014.
+The process of retiring [pear.phpunit.de](https://pear.phpunit.de/) is tracked in [ticket #1229](https://github.com/sebastianbergmann/phpunit/issues/1229). The final step will be the shutdown of [pear.phpunit.de](https://pear.phpunit.de/). This will happen on December 31, 2014.
 
 ### Removing a PEAR-installed PHPUnit environment
 
