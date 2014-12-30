@@ -4,7 +4,7 @@ Since PHPUnit 3.7, released in the fall of 2012, using the PEAR Installer was no
 
 Starting with [[PHPUnit 4.0|Release Announcement for PHPUnit 4.0.0]] the PEAR package of PHPUnit was merely a distribution mechanism for the PHP Archive (PHAR) and many of PHPUnit's dependencies were no longer released as PEAR packages. Furthermore, the PEAR installation method has been removed from the documentation.
 
-We are taking the next step in retiring the PEAR installation method with today's release of PHPUnit 3.7.35 and PHPUnit 4.0.17. These two releases are the last versions of PHPUnit released as PEAR packages. Installing them using the PEAR Installer will trigger a deprecation message on every execution of the commandline test runner.
+We are taking the next step in retiring the PEAR installation method with today's (April 21, 2014) release of PHPUnit 3.7.35 and PHPUnit 4.0.17. These two releases are the last versions of PHPUnit released as PEAR packages. Installing them using the PEAR Installer will trigger a deprecation message on every execution of the commandline test runner.
 
 ***
 
