@@ -1,0 +1,1 @@
+This fork is to explore the feasibility of implementing an `@expectedShutdownError <code>`. There are some initial notes in a [StackOverflow discussion](http://stackoverflow.com/a/13981583/250838) with [hek2mgl](http://stackoverflow.com/users/171318/hek2mgl).
